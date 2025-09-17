@@ -46,6 +46,28 @@ Sistema completo de gerenciamento de pedidos para loja online, desenvolvido com 
 - ✅ Senhas criptografadas com BCrypt
 - ✅ Proteção contra ataques comuns
 
+## 🏗️ Arquitetura
+
+O projeto segue Clean Architecture com as seguintes camadas:
+
+```
+src/main/java/com/pipokinhas/ordermanagement/
+├── domain/              # Entidades e regras de negócio
+│   ├── entity/          # Entidades JPA
+│   └── exception/       # Exceções de domínio
+├── application/         # Casos de uso e lógica de aplicação
+│   ├── dto/             # Data Transfer Objects
+│   ├── mapper/          # Mapeadores (MapStruct)
+│   └── service/         # Serviços de aplicação
+├── infrastructure/      # Detalhes de infraestrutura
+│   ├── config/          # Configurações
+│   ├── persistence/     # Repositórios JPA
+│   └── security/        # Segurança e JWT
+└── presentation/        # Camada de apresentação
+    ├── controller/      # Controllers REST
+    └── exception/       # Tratamento global de exceções
+```
+
 ## 🛠️ Instalação e Configuração
 
 ### Pré-requisitos
@@ -193,29 +215,15 @@ Authorization: Bearer SEU_TOKEN
 }
 ```
 
-## 🏗️ Arquitetura
-
-O projeto segue Clean Architecture com as seguintes camadas:
-
-```
-src/main/java/com/pipokinhas/ordermanagement/
-├── domain/              # Entidades e regras de negócio
-│   ├── entity/          # Entidades JPA
-│   └── exception/       # Exceções de domínio
-├── application/         # Casos de uso e lógica de aplicação
-│   ├── dto/             # Data Transfer Objects
-│   ├── mapper/          # Mapeadores (MapStruct)
-│   └── service/         # Serviços de aplicação
-├── infrastructure/      # Detalhes de infraestrutura
-│   ├── config/          # Configurações
-│   ├── persistence/     # Repositórios JPA
-│   └── security/        # Segurança e JWT
-└── presentation/        # Camada de apresentação
-    ├── controller/      # Controllers REST
-    └── exception/       # Tratamento global de exceções
-```
-
 ## 📊 Banco de Dados
+
+### Acessando o H2 Console
+
+1. Acesse: http://localhost:8080/h2-console
+2. Configurações:
+   - JDBC URL: `jdbc:h2:mem:devdb`
+   - Username: `sa`
+   - Password: `password`
 
 ### Modelo de Dados
 
@@ -266,14 +274,6 @@ src/main/java/com/pipokinhas/ordermanagement/
 - unit_price
 - discount
 - total_price
-
-### Acessando o H2 Console
-
-1. Acesse: http://localhost:8080/h2-console
-2. Configurações:
-   - JDBC URL: `jdbc:h2:mem:testdb`
-   - Username: `sa`
-   - Password: `password`
 
 ## 🧪 Testes
 
