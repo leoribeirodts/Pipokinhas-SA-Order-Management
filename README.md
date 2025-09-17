@@ -233,34 +233,6 @@ src/
     - Swagger UI: http://localhost:8080/swagger-ui.html
     - H2 Console: http://localhost:8080/h2-console
 
-### Profiles de Ambiente
-
-**Desenvolvimento (dev) - Padrão**
-
-```yaml
-spring.profiles.active: dev
-# H2 em memória
-# Console H2 habilitado
-# Logs detalhados
-```
-
-**Produção (prod)**
-
-```bash
-mvn spring-boot:run -Dspring.profiles.active=prod
-# PostgreSQL configurado
-# Logs otimizados
-# Swagger desabilitado
-```
-
-**Testes (test)**
-
-```bash
-mvn test -Dspring.profiles.active=test
-# Banco em memória isolado
-# Configurações de teste
-```
-
 ## 📚 Documentação da API
 
 ### Swagger/OpenAPI
