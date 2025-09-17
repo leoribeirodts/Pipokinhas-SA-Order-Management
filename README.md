@@ -6,18 +6,18 @@ Sistema completo de gerenciamento de pedidos desenvolvido em Spring Boot, implem
 
 ## 📋 Índice
 
-- [Visão Geral](#visão-geral)
-- [Arquitetura e Design](#arquitetura-e-design)
-- [Funcionalidades](#funcionalidades)
-- [Tecnologias Utilizadas](#tecnologias-utilizadas)
-- [Estrutura do Projeto](#estrutura-do-projeto)
-- [Configuração e Execução](#configuração-e-execução)
-- [Documentação da API](#documentação-da-api)
-- [Tutoriais de Teste](#tutoriais-de-teste)
-- [Testes](#testes)
-- [Segurança](#segurança)
-- [Qualidade de Código](#qualidade-de-código)
-- [Considerações Técnicas](#considerações-técnicas)
+- [Visão Geral](#-visão-geral)
+- [Arquitetura e Design](#️-arquitetura-e-design)
+- [Funcionalidades](#-funcionalidades)
+- [Tecnologias Utilizadas](#-tecnologias-utilizadas)
+- [Estrutura do Projeto](#-estrutura-do-projeto)
+- [Configuração e Execução](#️-configuração-e-execução)
+- [Documentação da API](#-documentação-da-api)
+- [Tutoriais de Teste](#-tutoriais-de-teste)
+- [Testes](#-testes)
+- [Segurança](#-segurança)
+- [Qualidade de Código](#-qualidade-de-código)
+- [Considerações Técnicas](#️-considerações-técnicas)
 
 # 🎯 Visão Geral
 
