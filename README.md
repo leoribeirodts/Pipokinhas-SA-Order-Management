@@ -21,7 +21,7 @@ Sistema completo de gerenciamento de pedidos desenvolvido em Spring Boot, implem
 
 # 🎯 Visão Geral
 
-Este sistema foi desenvolvido para atender todos os requisitos do case técnico, implementando um backend robusto para gerenciamento de pedidos com foco em:
+Desenvolvi este sistema para atender todos os requisitos do case técnico, implementando um backend robusto para gerenciamento de pedidos com foco em:
 
 - **Alta Qualidade**: Código limpo, testável e de fácil manutenção.
 - **Arquitetura Sólida**: Aplicação dos princípios SOLID e Clean Architecture
