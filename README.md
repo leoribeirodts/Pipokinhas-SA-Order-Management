@@ -213,7 +213,7 @@ src/
 1. **Clone o repositório**
     
     ```bash
-    git clone https://github.com/seu-usuario/order-management-system.git
+    git clone https://github.com/leoribeirodts/Pipokinhas-SA-Order-Management.git
     cd order-management-system
     ```
     
